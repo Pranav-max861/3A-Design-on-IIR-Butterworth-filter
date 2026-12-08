@@ -49,6 +49,13 @@ plot(2 * w, abs(Hw));
 xgrid();
 xtitle("Frequency Response of Butterworth IIR LPF", "Normalized Digital Frequency w", "Magnitude");
 
+# CALCULATIONS:
+<img width="811" height="1280" alt="image" src="https://github.com/user-attachments/assets/af0c872f-1a1f-4d97-a822-8753f7f53bee" />
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/c8675e4b-41b0-43be-af90-987866187b97" />
+<img width="835" height="1280" alt="image" src="https://github.com/user-attachments/assets/eefdf5d1-4160-4c30-a877-d3f2c4ff1ab5" />
+
+
+
 
 # OUTPUT: 
 <img width="1122" height="656" alt="{B6CFA5A2-7123-44C6-8813-A35F7BC3ECD4}" src="https://github.com/user-attachments/assets/e801b8de-d1be-483b-b5b9-a358b4eeaf3c" />
